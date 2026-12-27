@@ -46,7 +46,7 @@
 - **[PT Visa Indo Corporate Website](https://project-ptvisaindo-vercel.vercel.app/)** — *Company profile* &amp; panel admin berbasis Laravel dan Sanctum API.
 - **PT Visa Indo Mobile (`pt_visa_indo_app`)** — Aplikasi Android berbasis Flutter yang terintegrasi dengan ERP API menggunakan Dio serta *build* APK otomatis via GitHub Actions.
 - **Kriya Nusantara** — Sistem manajemen produk kerajinan menggunakan Laravel, MySQL, dan ekspor laporan DomPDF.
-- **[JK Toys Store Mobile (UI/UX)](https://www.figma.com/design/JqYz0x6NnJTT5KBzHho6LV/PROJECT-JK-TOYS-STORE--FIX-?node-id=73-2&t=v8jWVPk3kwXg5LYi-1)** — Prototipe aplikasi *e-commerce* interaktif di Figma lengkap dengan alur pembayaran *mobile banking*, *e-wallet*, &amp; QRIS.
+- **[JK Toys Store Mobile (UI/UX)](https://www.figma.com/proto/JqYz0x6NnJTT5KBzHho6LV/PROJECT-JK-TOYS-STORE--FIX-?node-id=73-265&p=f&t=BHsSSKNZ2DcI2xKU-1&scaling=scale-down&content-scaling=fixed&page-id=73%3A2&starting-point-node-id=73%3A265)** — Prototipe aplikasi *e-commerce* interaktif di Figma lengkap dengan alur pembayaran *mobile banking*, *e-wallet*, &amp; QRIS.
 
 ---
 
