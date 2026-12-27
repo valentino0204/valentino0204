@@ -53,10 +53,10 @@
 ### 📊 Statistik GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=valentino0204&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=valentino0204&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=valentino0204&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./assets/streak.svg" alt="GitHub Streak" />
 </div>
